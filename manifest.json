@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "40ff45f8-386a-59ec-b8e2-39e9cbc4763f",
+  "repoType": "project",
+  "name": "Heart Project",
+  "entrypoints": {
+    "project": "project/project.json"
+  }
+}
