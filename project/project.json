@@ -9,16 +9,13 @@
     "revision": "9d92795aaf59635c08d3c818e9349aea6e431ef7",
     "name": "3D model viewer"
   },
-  "models": {
-    "heart": {
-      "id": "cc489c6e-a861-5128-bdbd-99769de8d7df",
-      "repoType": "object-3d",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/assets/heart/manifest.json",
-      "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
-      "name": "Human heart"
-    }
+  "model": {
+    "id": "cc489c6e-a861-5128-bdbd-99769de8d7df",
+    "repoType": "object-3d",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-human-body/6cd627396f87d7c91c5678890d363cc454d66af0/assets/heart/manifest.json",
+    "revision": "6cd627396f87d7c91c5678890d363cc454d66af0",
+    "name": "Human heart"
   },
-  "defaultModel": "heart",
   "shards": {},
   "parents": [
     {
